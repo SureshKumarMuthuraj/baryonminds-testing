@@ -44,14 +44,14 @@ public class StepDefinitions {
 		pageObjects = new PageObjects();
 		common = new Common(driver);
 		
-		driver.executeScript("mobile: shell", Map.of(
-		        "command", "settings",
-		        "args", List.of(
-		            "put", "global",
-		            "policy_control",
-		            "immersive.navigation=*"
-		        )
-		    ));
+//		driver.executeScript("mobile: shell", Map.of(
+//		        "command", "settings",
+//		        "args", List.of(
+//		            "put", "global",
+//		            "policy_control",
+//		            "immersive.navigation=*"
+//		        )
+//		    ));
 
 	}
 

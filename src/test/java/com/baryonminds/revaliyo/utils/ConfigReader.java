@@ -17,7 +17,7 @@ public class ConfigReader {
     	
     	  String configFile = System.getProperty(
     	            "config",
-    	            "config/androidDevice.json"
+    	            "config/androidEmulator.json"
     	    );
 
 
